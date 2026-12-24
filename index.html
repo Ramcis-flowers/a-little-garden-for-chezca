@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7f1">
+  <title>A little regalo for Chezca 🌷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="float f1">✿</span><span class="float f2">❀</span>
+    <span class="float f3">✿</span><span class="float f4">❀</span>
+    <span class="float f5">✧</span>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="#home">✿ a little garden</a>
+    <span>made with a little thought ♡</span>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><i></i> a tiny christmas surprise</div>
+      <h1>Hi, Chezca! <span>♡</span></h1>
+      <p class="hero-copy">HAHAHA. I made a little something for you.</p>
+      <button class="primary-btn" id="openGarden">Open your regalo na hehe <b>✿</b></button>
+      <p class="signature">— Ramcis</p>
+      <div class="hero-garden" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-a"></div><div class="hill hill-b"></div>
+        <span class="garden-emoji e1">🌷</span><span class="garden-emoji e2">🌼</span>
+        <span class="garden-emoji e3">🌸</span><span class="garden-emoji e4">🌻</span>
+        <span class="garden-emoji e5">🌷</span><span class="garden-emoji e6">🦋</span>
+      </div>
+    </section>
+
+    <div id="gardenContent" class="hidden">
+      <section class="section greeting" id="greeting">
+        <div class="kicker">01 · a christmas note</div>
+        <article class="paper">
+          <div class="paper-stamp">✿</div>
+          <p class="script">Merry Christmas, Chezca!</p>
+          <h2>Wishing you a season full of<br><em>peace, joy, and blessings.</em></h2>
+          <p>I hope you have a genuinely lovely Christmas, filled with good moments, warm memories, and plenty of reasons to laugh. May God continue to guide you, protect you, and bless you and the people you love.</p>
+          <p>Enjoy your day, okay? You deserve a little extra happiness this season. ♡</p>
+          <div class="signoff">Have a blessed Christmas! <span>— Ramcis</span></div>
+        </article>
+      </section>
+
+      <section class="section photos" id="photos">
+        <div class="kicker">02 · a few snapshots</div>
+        <h2 class="section-title">A little collection <em>of you.</em></h2>
+        <p class="section-intro">Three little snapshots for this tiny corner of the internet.</p>
+        <div class="photo-grid">
+          <button class="photo-card tilt-left" data-photo="assets/chezca-1.jpg" aria-label="View first photo">
+            <img src="assets/chezca-1.jpg" alt="Chezca, photo one"><span class="tape"></span><span class="photo-caption">a little moment ♡</span>
+          </button>
+          <button class="photo-card tilt-right" data-photo="assets/chezca-2.jpg" aria-label="View second photo">
+            <img src="assets/chezca-2.jpg" alt="Chezca, photo two"><span class="tape pink"></span><span class="photo-caption">another little memory</span>
+          </button>
+          <button class="photo-card tilt-small" data-photo="assets/chezca-3.jpg" aria-label="View third photo">
+            <img src="assets/chezca-3.jpg" alt="Chezca, photo three"><span class="tape green"></span><span class="photo-caption">just because 🌷</span>
+          </button>
+        </div>
+        <p class="tiny-note">tap a picture to see it a little closer</p>
+      </section>
+
+      <section class="section story" id="story">
+        <div class="kicker">03 · how it started</div>
+        <h2 class="section-title">A little story <em>of how we met.</em></h2>
+        <article class="story-card">
+          <span class="story-icon">🌱</span>
+          <p>Funny how some people enter our lives in unexpected ways. We first crossed paths through Jake. Honestly, my first impression wasn't what you'd expect. I initially thought you were a poser, so I didn't really pay much attention. Then I found out it was actually you, and my reaction was basically, “Oh, wow.” HAHAHA.</p>
+          <p>As I got to know you, I started noticing the little things: how clumsy you can be, your laugh, and the kind of presence that naturally makes someone want to look out for you. They're small things, but somehow, they're the things that make you memorable.</p>
+          <p>There was a time I chose to quietly step back when I learned Jake liked you. I didn't want to get in between anything or make things complicated. And now, here we are, with a little story worth looking back on.</p>
+          <div class="story-end">Some beginnings are unexpected. ✿</div>
+        </article>
+      </section>
+
+      <section class="section little-things" id="little-things">
+        <div class="kicker">04 · the little things</div>
+        <h2 class="section-title">Things that make you <em>you.</em></h2>
+        <p class="section-intro">Tap a flower. I left a tiny note inside.</p>
+        <div class="flower-notes">
+          <button class="note-flower" data-note="Your clumsy moments are honestly so endearing. They make you, you. 🌷"><span>🌷</span><small>your clumsy side</small></button>
+          <button class="note-flower" data-note="Your laugh is one of those little things that can make an ordinary moment feel special. ♡"><span>🌼</span><small>that cute laugh</small></button>
+          <button class="note-flower" data-note="I appreciate getting to know the person behind all those little moments. 🌸"><span>🌸</span><small>simply being you</small></button>
+        </div>
+        <div class="note-reveal" id="noteReveal" aria-live="polite">Choose a flower to reveal its note. ✿</div>
+      </section>
+
+      <section class="section message" id="message">
+        <div class="kicker">05 · something from me</div>
+        <h2 class="section-title">No rush, just <em>something genuine.</em></h2>
+        <article class="paper message-paper">
+          <p>Chezca, I just want you to know that I'm genuinely interested in getting to know you more. I don't want to rush anything or make you feel like you have to figure things out right away.</p>
+          <p>When the time comes, I want whatever we build to be genuine. Something founded on honesty, respect, patience, and understanding. I don't want to impress you with promises I can't prove. I'd rather let my actions show you what I mean, little by little.</p>
+          <p>For now, I'm happy to get to know you at a pace we're both comfortable with. No pressure and no expectations for you to say anything in return. I just wanted to give you this little surprise and let you know that I appreciate you.</p>
+          <div class="signoff">Take care always, okay? ♡<span>— Ramcis</span></div>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-flower">✿</div>
+        <p>That's the little surprise.</p>
+        <h2>Have a blessed Christmas, Chezca!</h2>
+        <span>made with care · Ramcis ♡</span>
+      </footer>
+    </div>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="close-lightbox" id="closeLightbox" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Chezca photo enlarged">
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
